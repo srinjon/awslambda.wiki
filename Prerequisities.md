@@ -8,6 +8,7 @@ You need to follow such steps before creating your first **AWS Lambda** function
 ## Create an AWS Account
 If you don't have an AWS account, follow these simple steps:
 1. First you need to go [https://aws.amazon.com/](https://aws.amazon.com/) and then click on **Create an AWS Account**.
+[View Demo](https://github.com/srinjon/awslambda/blob/main/Screenshare%20-%202025-03-03%207_32_21%20PM.mp4)
 2. Then, you will provide your **Email Address**, a **Password**, an **Account Name** , and your **Contact Details** (like address and phone number).
 3. Now, select the support plan that works for you. If you're just getting started, the **Free Tier** plan is perfect for learning AWS services like **AWS Lambda**.
 4. After choosing a support plan, you must now add your billing information through a valid **credit or debit card**. AWS gives you **12 months of Free Tier usage**, so you can use many services for free within certain limits.
