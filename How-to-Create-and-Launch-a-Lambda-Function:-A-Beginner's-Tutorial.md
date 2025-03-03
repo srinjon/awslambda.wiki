@@ -1,1 +1,1 @@
-1. [Prerequisits](Prerequisits)
+1. [Prerequisits](Prerequisities)
