@@ -8,11 +8,12 @@ You need to follow such steps before creating your first **AWS Lambda** function
 ## Sign in to your AWS Account
 1. To sign in to your AWS account, first visit [https://aws.amazon.com/](https://aws.amazon.com/), click on **My Account**, and then select **AWS Management Console**. If you already have an AWS account, click on **Sign in using root user email**. If you don't have an account, click on **Create a new AWS Account** from the **IAM user sign-in** section.
 
-2. Then, you will provide your **Email Address**, a **Password**, an **Account Name** , and your **Contact Details** (like address and phone number).
-3. Now, select the support plan that works for you. If you're just getting started, the **Free Tier** plan is perfect for learning AWS services like **AWS Lambda**.
-4. After choosing a support plan, you must now add your billing information through a valid **credit or debit card**. AWS gives you **12 months of Free Tier usage**, so you can use many services for free within certain limits.
-5. Now, AWS will ask you to confirm your identity through a quick **phone call** or **text message**.
-6. Once your account is ready, go to the [AWS Console](https://aws.amazon.com/console/) and log in using your credentials and start exploring AWS services.
+2. If you already have an AWS account, click on **"Sign in using root user email"**. On the sign-in page, select **"Root user"** to get unrestricted access. Then, enter your **root user email address** and click **"Next"**. After that, enter your **password** and click the **"Sign in"** button. 
+
+3. After logging in, you may be prompted to register **multi-factor authentication (MFA)**. If you don't want to set up MFA at this time, click **"Skip for now"**. Once this is done, your sign-in process is complete, and you're all set to start building with **AWS Lambda**.
+
+4. If you don't have an AWS account, click on **"Create a new AWS Account"** from the **IAM user sign-in** section. You will be redirected to the **Sign up for AWS** page, where you need to enter a new **root user email address** and an **AWS account name**, then click on **"Verify email address"**. After completing the security verification, you will be prompted to create a **password** for your AWS account and provide the required **additional details**.
+
 
 ## Create an IAM role for AWS Lambda
 
