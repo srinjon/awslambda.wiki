@@ -16,6 +16,8 @@ You need to follow such steps before creating your first **AWS Lambda** function
 
 5. Now, in the **"Create your password"** section, enter your new **root user password**, confirm the password in the **"Confirm root user password"** field, and click **"Continue"** to proceed to step 2. Next, in the **"Contact Information"** section, provide your personal details, including **full name**, **country**, **address**, **city**, **state**, and **postal code**. After filling in the required information, click **"Agree and Continue"** to move on to step 3.
 
+6. Now, at **Step 3**, you will see the **"Billing Information"** section, where you need to select a plan to use your AWS account. To use **AWS Lambda**, you can choose the **12-month free tier plan**, which is usually sufficient for getting started. You will need to provide your **credit/debit card details** and enter your **PAN number** (if you have a PAN card). After filling in the required information, click on **"Verify and Continue"** to proceed to **Step 4**.
+
 
 ## Create an IAM role for AWS Lambda
 
