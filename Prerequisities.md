@@ -14,6 +14,8 @@ You need to follow such steps before creating your first **AWS Lambda** function
 
 4. If you don't have an AWS account, click on **"Create a new AWS Account"** from the **"IAM user sign-in"** section. You will be redirected to the **"Sign up for AWS"** page, where you need to enter a new **"root user email address"** and an **"AWS account name"**, then click on **"Verify email address"**. After completing the security verification, you will be prompted to create a **"password"** for your AWS account and provide the required additional details.
 
+5. Now, in the **"Create your password"** section, enter your new **root user password**, confirm the password in the **"Confirm root user password"** field, and click **"Continue"** to proceed to step 2. Next, in the **"Contact Information"** section, provide your personal details, including **full name**, **country**, **address**, **city**, **state**, and **postal code**. After filling in the required information, click **"Agree and Continue"** to move on to step 3.
+
 
 ## Create an IAM role for AWS Lambda
 
