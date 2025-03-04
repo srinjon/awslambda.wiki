@@ -43,17 +43,48 @@ arn:aws:iam::891377147817:role/LambdaExecutionRole
 
 ## Install and Configure AWS CLI
 Now, you need to install the AWS CLI (Command Line Interface) tool. This tool allows you to manage and interact with your AWS services directly from your command line or terminal instead of always using the AWS Management Console (web interface).
-### Windows
-1. To download and install AWS CLI, you have to go to the official **AWS CLI Download** Page:  
+### How to Install AWS CLI on Windows?
+1. To download and install AWS CLI on Windows, you have to go to the official **AWS CLI Download** Page:  
 https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
 
-2. After you enter the official **AWS CLI download page**, scroll down and download the Windows version **(.msi file)**. After the download finishes, find the **.msi file** in your folder. Double-click it to open the **installation wizard.** Then, follow the steps on the screen and complete the setup. You can use the **default settings** unless you want to change the **installation path.**
+2. After you enter the official **AWS CLI download page**, scroll down and download the Windows version **(.msi file)**. After the download finishes, find the **".msi file"** in your folder. Double-click it to open the **installation wizard.** Then, follow the steps on the screen and complete the setup. You can use the **default settings** unless you want to change the **installation path.**
 
 3. Once the installation is complete, you need to verify whether the CLI is installed or not. To do this, open the **Command Prompt (CMD)** or **Windows PowerShell**, type the following command, and press **Enter**.
 ```
 aws  --version
 ```
 4. You should see the installed AWS CLI version displayed (for example: aws-cli/2.x.x).
+### How to Install AWS CLI on Linux?
+1. At first, you need to update your system packages:
+```
+sudo apt update
+```
+2. Install the unzip package if it's not installed on your local machine:
+```
+sudo apt install unzip
+```
+3. Now, to download the **AWS CLI installation file**, **copy** this below command and **paste** it on your command terminal:
+```
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+```
+4. After successful installation of this file, you need to unzip this installation file:
+```
+unzip awscliv2.zip
+```
+5. Now run this below command of the installer at your final step:
+```
+sudo ./aws/install
+```
+6. Finally, AWS CLI installation is done on your Linux machine. Now you need to verify that AWS CLI is installed correctly or not through this command:
+```
+aws --version
+```
+7. If the installation was successful, you'll see something like:
+```
+aws-cli/2.x.x Python/3.x.x Linux/...
+
+```
+
 
 ## Install a Code Editor
 
