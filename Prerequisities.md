@@ -48,6 +48,12 @@ https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
 
 2. After you enter the official **AWS CLI download page**, scroll down and download the Windows version **(.msi file)**. After the download finishes, find the **.msi file** in your folder. Double-click it to open the **installation wizard.** Then, follow the steps on the screen and complete the setup. You can use the **default settings** unless you want to change the **installation path.**
 
+3. Once the installation is complete, you need to verify whether the CLI is installed or not. To do this, open the **Command Prompt (CMD)** or **Windows PowerShell**, type the following command, and press **Enter**.
+```
+aws  --version
+```
+4. You should see the installed AWS CLI version displayed (for example: aws-cli/2.x.x).
+
 ## Install a Code Editor
 
 ## Install AWS SDK for Your Programming Language
