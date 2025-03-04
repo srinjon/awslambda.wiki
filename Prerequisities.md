@@ -39,6 +39,7 @@ arn:aws:iam::891377147817:role/LambdaExecutionRole
 ```
 
 ## Install and Configure AWS CLI
+Now, you need to install the AWS CLI (Command Line Interface) tool. This tool allows you to manage and interact with your AWS services directly from your command line or terminal instead of always using the AWS Management Console (web interface).
 
 ## Install a Code Editor
 
