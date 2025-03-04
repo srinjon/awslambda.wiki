@@ -18,6 +18,8 @@ You need to follow such steps before creating your first **AWS Lambda** function
 
 6. Now, at **Step 3**, you will see the **"Billing Information"** section, where you need to select a plan to use your AWS account. To use **AWS Lambda**, you can choose the **12-month free tier plan**, which is usually sufficient for getting started. You will need to provide your **credit/debit card details** and enter your **PAN number** (if you have a PAN card). After filling in the required information, click on **"Verify and Continue"** to proceed to **Step 4**.
 
+7. After selecting the free tier plan, you will need to confirm your identity. In the **"Confirm your identity"** section, select the **"Primary purpose of account registration"**(whether it's for personal use, a company, or business development purposes) and choose the **"Ownership type"**. Once you have provided this information, click **"Continue"** to proceed to the final step.
+
 
 ## Create an IAM role for AWS Lambda
 
