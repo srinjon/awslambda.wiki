@@ -33,7 +33,7 @@ Now, you need to create an **IAM (Identity and Access Management)** role for AWS
 ![IAM role dashboard](https://github.com/srinjon/awslambda/blob/main/Screenshot%20from%202025-03-04%2016-34-01.png)
 
 3. Now, if you click on the specific role **"LambdaExecutionRole"**, you will see the **summary** of this role. From there, copy the **ARN (Amazon Resource Name)** and make a note of it, as it is required when deploying your **Lambda function** through the **AWS CLI (Command Line Interface)**.
-The IAM role ARM looks like this: 
+The IAM role ARN looks like this: 
 ```
 arn:aws:iam::891377147817:role/LambdaExecutionRole
 ```
