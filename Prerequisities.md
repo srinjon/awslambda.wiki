@@ -7,6 +7,8 @@ You need to follow such steps before creating your first **AWS Lambda** function
 5. [Install AWS SDK for Your Programming Language](#install-aws-sdk-for-your-programming-language)
 ## Sign in to your AWS Account
 1. To sign in to your AWS account, first visit [https://aws.amazon.com/](https://aws.amazon.com/), click on **"My Account"**, and then select **"AWS Management Console"**. If you already have an AWS account, click on **"Sign in using root user email"**; otherwise, click on **"Create a new AWS Account"** from the **"IAM user sign-in"** section.
+###### AWS Management Console
+![image](https://github.com/user-attachments/assets/989046ff-b94a-46aa-a7db-57f29d04cc00)
 
 2. If you already have an AWS account, click on **"Sign in using root user email"**. On the sign-in page, select **"Root user"** to get unrestricted access. Then, enter your **"root user email address"** and click **"Next"**. After that, enter your **"password"** and click the **"Sign in"** button. 
 
