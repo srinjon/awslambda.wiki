@@ -24,7 +24,9 @@ You need to follow such steps before creating your first **AWS Lambda** function
 
 
 ## Create an IAM role for AWS Lambda
+Now, you need to create an **IAM (Identity and Access Management)** role for AWS Lambda because Lambda functions need permissions to interact with other AWS services and resources securely.
 
+1. After logging into your AWS account, you need to create an **IAM role**. First, open the [Identity and Access Management (IAM) Console](https://console.aws.amazon.com/iam/). In the **IAM Dashboard**, click on **"Roles"** under the **"Access Management"** section in the left-hand menu.
 
 
 ## Install and Configure AWS CLI
