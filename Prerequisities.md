@@ -46,6 +46,8 @@ Now, you need to install the AWS CLI (Command Line Interface) tool. This tool al
 1. To download and install AWS CLI, you have to go to the official **AWS CLI Download** Page:  
 https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
 
+2. After you enter the official **AWS CLI download page**, scroll down and download the Windows version **(.msi file)**. After the download finishes, find the **.msi file** in your folder. Double-click it to open the **installation wizard.** Then, follow the steps on the screen and complete the setup. You can use the **default settings** unless you want to change the **installation path.**
+
 ## Install a Code Editor
 
 ## Install AWS SDK for Your Programming Language
