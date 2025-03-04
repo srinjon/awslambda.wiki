@@ -1,1 +1,1 @@
-Welcome to the awslambda wiki!
+1. [Prerequisits](Prerequisities)
