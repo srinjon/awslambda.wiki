@@ -6,7 +6,7 @@ You need to follow such steps before creating your first **AWS Lambda** function
 4. [Install a Code Editor](#install-a-code-editor)
 5. [Install AWS SDK for Your Programming Language](#install-aws-sdk-for-your-programming-language)
 ## Sign in to your AWS Account
-1. To sign in to your AWS account, first visit [https://aws.amazon.com/](https://aws.amazon.com/), click on **"Sign In to the Console"**. If you already have an AWS account, click on **"Sign in using root user email"**. If you don't have an account, click on **"Create a new AWS Account"** from the **"IAM user sign-in"** section.
+1. To sign in to your AWS account, first visit [https://aws.amazon.com/](https://aws.amazon.com/), click on **"Sign In to the Console"**. If you already have an AWS account, click on **"Sign in using root user email"**; otherwise, click on **"Create a new AWS Account"** from the **"IAM user sign-in"** section.
 
 2. If you already have an AWS account, click on **"Sign in using root user email"**. On the sign-in page, select **"Root user"** to get unrestricted access. Then, enter your **"root user email address"** and click **"Next"**. After that, enter your **"password"** and click the **"Sign in"** button. 
 
@@ -14,11 +14,13 @@ You need to follow such steps before creating your first **AWS Lambda** function
 
 4. If you don't have an AWS account, click on **"Create a new AWS Account"** from the **"IAM user sign-in"** section. You will be redirected to the **"Sign up for AWS"** page, where you need to enter a new **"root user email address"** and an **"AWS account name"**, then click on **"Verify email address"**. After completing the security verification, you will be prompted to create a **"password"** for your AWS account and provide the required additional details.
 
-5. Now, in the **"Create your password"** section, enter your new **root user password**, confirm the password in the **"Confirm root user password"** field, and click **"Continue"** to proceed to step 2. Next, in the **"Contact Information"** section, provide your personal details, including **full name**, **country**, **address**, **city**, **state**, and **postal code**. After filling in the required information, click **"Agree and Continue"** to move on to step 3.
+5. Now, in the **"Create your password"** section, enter your new **root user password**, confirm the password in the **"Confirm root user password"** field, and click **"Continue"** to proceed. Next, in the **"Contact Information"** section, provide your personal details, including **full name**, **country**, **address**, **city**, **state**, and **postal code**. After filling in the required information, click **"Agree and Continue"**.
 
-6. Now, at **Step 3**, you will see the **"Billing Information"** section, where you need to select a plan to use your AWS account. To use **AWS Lambda**, you can choose the **12-month free tier plan**, which is usually sufficient for getting started. You will need to provide your **credit/debit card details** and enter your **PAN number** (if you have a PAN card). After filling in the required information, click on **"Verify and Continue"** to proceed to step 4.
+6. Now, you will see the **"Billing Information"** section, where you need to select a plan to use your AWS account. To use **AWS Lambda**, you can choose the **12-month free tier plan**, which is usually sufficient for getting started. You will need to provide your **credit/debit card details** and enter your **PAN number** (if you have a PAN card). After filling in the required information, click on **"Verify and Continue"** to proceed to the next step.
 
 7. After selecting the free tier plan, you will need to confirm your identity. In the **"Confirm your identity"** section, select the **"Primary purpose of account registration"**(whether it's for personal use, a company, or business development purposes) and choose the **"Ownership type"**. Once you have provided this information, click **"Continue"** to proceed to the final step.
+
+8. After verifying your identity, your AWS account will be ready. You can now log in to your AWS account through the [AWS Management Console](https://aws.amazon.com/console/) by following the steps mentioned above in **1, 2, and 3**.
 
 
 ## Create an IAM role for AWS Lambda
