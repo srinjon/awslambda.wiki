@@ -28,6 +28,8 @@ Now, you need to create an **IAM (Identity and Access Management)** role for AWS
 
 1. After logging into your AWS account, you need to create an **IAM role**. First, open the [Identity and Access Management (IAM) Console](https://console.aws.amazon.com/iam/). In the **IAM Dashboard**, click on **"Roles"** under the **"Access Management"** section in the left-hand menu.
 
+2. Now, on the **"Roles"** dashboard, click on **"Create Role"**. In the **"Select Trusted Entity"** section, choose **"AWS Service"** as the trusted entity type and select **"Lambda"** as the use case. Click **"Next"**. In the **"Add Permissions"** section, search for **"AWSLambdaBasicExecutionRole"**, select this policy, and click **"Next"**. Then, provide a **role name** (for example, **LambdaExecutionRole**) and click **"Create Role"**. Once created, you will see your role name **"LambdaExecutionRole"** listed on the dashboard.
+
 
 ## Install and Configure AWS CLI
 
