@@ -11,6 +11,7 @@ You need to follow such steps before creating your first **AWS Lambda** function
 ![image](https://github.com/user-attachments/assets/989046ff-b94a-46aa-a7db-57f29d04cc00)
 
 2. If you already have an AWS account, click on **"Sign in using root user email"**. On the sign-in page, select **"Root user"** to get unrestricted access. Then, enter your **"root user email address"** and click **"Next"**. After that, enter your **"password"** and click the **"Sign in"** button. 
+<img width="1440" alt="Screenshot 2025-03-04 at 11 26 54 PM" src="https://github.com/user-attachments/assets/66dbd134-e8a6-47a1-b7e1-8c351c12170a" />
 
 3. After logging in, you may be prompted to register **"multi-factor authentication (MFA)"**. If you don't want to set up MFA at this time, click **"Skip for now"**. Once this is done, your sign-in process is complete, and you're all set to start building with **"AWS Lambda"**.
 
