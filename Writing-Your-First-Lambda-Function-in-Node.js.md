@@ -23,3 +23,31 @@ Then check:
 npm -v 
 ```
 This shows the **npm version** installed.
+### How to Install Node.js on Linux?
+1. Before installing anything, it's best to update your package manager to make sure you're getting the latest versions. This ensures your system is ready for new installations. You need to run the following two commands:
+``` 
+sudo apt update
+sudo apt upgrade -y
+```
+2. There are two common ways to install Node.js on Linux:
+  - Install from Ubuntu/Debian Package Manager:
+```
+sudo apt install nodejs -y
+sudo apt install npm -y
+```
+where **node.js: Installs Node.js** and **npm: Installs Node Package Manager**, which is used to manage Node.js packages.
+  - Install Latest Version:
+For the latest Node.js version, use **NodeSource**, for **Node.js 20.x**:
+```
+curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+```
+Install Node.js:
+```
+sudo apt install -y nodejs
+```
+3. Now you need to check if Node.js and npm are installed properly or not by following these commands:
+```
+node -v
+npm -v
+```
+This shows the **Node.js** version (e.g., v20.5.1) and the **npm** version (e.g., 9.8.1).
