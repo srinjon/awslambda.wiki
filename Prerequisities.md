@@ -117,5 +117,11 @@ Now, your AWS CLI is installed and ready to use on **macOS via Homebrew**.
 brew upgrade awscli
 ```
 ## Install a Code Editor
+To make your code easier to debug and manage, you now need to install a text editor where you will write your first Lambda function.
+##### Recommended IDEs for AWS Lambda Development:
+
+ - Visual Studio Code (Best for JavaScript/Node.js)
+ - PyCharm (Best for Python)
+ - ntelliJ IDEA (Best for Java/Scala)
 
 ## Install AWS SDK for Your Programming Language
