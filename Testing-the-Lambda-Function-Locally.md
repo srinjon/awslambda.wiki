@@ -1,1 +1,0 @@
-Testing the Lambda Function Locally
