@@ -1,1 +1,0 @@
-Method 2: Deploy You Lambda Function Using AWS CLI
