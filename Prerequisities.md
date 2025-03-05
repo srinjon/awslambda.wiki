@@ -55,7 +55,7 @@ aws  --version
 ```
 4. You should see the installed AWS CLI version displayed (for example: aws-cli/2.x.x).
 ### How to Install AWS CLI on Linux?
-1. At first, you need to update your system packages:
+1. First, you need to update your system packages:
 ```
 sudo apt update
 ```
@@ -107,6 +107,10 @@ aws --version
 5. You should see output like:
 ```
 aws-cli/2.x.x Python/3.x.x macOS/xx.xx source/x86_64
+```
+6. If you want to upgrade the AWS CLI to the latest version in the future, then just run:
+```
+brew upgrade awscli
 ```
 ## Install a Code Editor
 
