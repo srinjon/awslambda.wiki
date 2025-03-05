@@ -84,8 +84,30 @@ aws --version
 aws-cli/2.x.x Python/3.x.x Linux/...
 
 ```
-
-
+### How to Install AWS CLI on macOS?
+1. First, visit the official **AWS CLI** download page, navigate to the **macOS** section, and download the **".pkg" installer file** to your specific folder.
+2. Now, go to the folder where you downloaded the **“.pkg”** file. Double-click on the file to launch the installer, and follow the on-screen instructions to complete the installation.
+#### But if you prefer to install AWS CLI through Homebrew, follow these steps:
+1. First, if you don't have any Homebrew, then open your terminal and run this command
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+2. Then, update this homebrew before starting the installation of AWS CLI:
+```
+brew update
+```
+3. Then, you need to run the following command to install **AWS CLI v2**:
+```
+brew install awscli
+```
+4. After installation is complete, check the version to confirm it’s installed:
+```
+aws --version
+```
+5. You should see output like:
+```
+aws-cli/2.x.x Python/3.x.x macOS/xx.xx source/x86_64
+```
 ## Install a Code Editor
 
 ## Install AWS SDK for Your Programming Language
