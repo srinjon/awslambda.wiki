@@ -54,6 +54,7 @@ https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
 aws  --version
 ```
 4. You should see the installed AWS CLI version displayed (for example: aws-cli/2.x.x).
+Now your AWS CLI is installed and ready to use on **windows**.
 ### How to Install AWS CLI on Linux?
 1. First, you need to update your system packages:
 ```
@@ -84,6 +85,7 @@ aws --version
 aws-cli/2.x.x Python/3.x.x Linux/...
 
 ```
+Now, your AWS CLI is installed and ready to use on **linux**.
 ### How to Install AWS CLI on macOS?
 1. First, visit the official **AWS CLI** download page, navigate to the **macOS** section, and download the **".pkg" installer file** to your specific folder.
 2. Now, go to the folder where you downloaded the **“.pkg”** file. Double-click on the file to launch the installer, and follow the on-screen instructions to complete the installation.
@@ -108,6 +110,8 @@ aws --version
 ```
 aws-cli/2.x.x Python/3.x.x macOS/xx.xx source/x86_64
 ```
+Now, your AWS CLI is installed and ready to use on **macOS via Homebrew**.
+
 6. If you want to upgrade the AWS CLI to the latest version in the future, then just run:
 ```
 brew upgrade awscli
