@@ -1,1 +1,0 @@
-Deploy Your Lambda Function Using AWS Management Console
