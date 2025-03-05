@@ -125,3 +125,62 @@ To make your code easier to debug and manage, you now need to install a text edi
  - ntelliJ IDEA (Best for Java/Scala)
 
 ## Install AWS SDK for Your Programming Language
+The **AWS SDK (Software Development Kit)** is required when your application or AWS Lambda function needs to interact with **AWS services** programmatically. It provides **pre-built functions** and **APIs** that make it easier to communicate with AWS services like **S3, DynamoDB, SNS, SQS, Lambda, and more.**
+
+Now, you can install the AWS SDK using the following command based on the programming language you use: 
+
+### 1. JavaScript/Node.js
+AWS SDK v3 (modular): 
+```
+npm install @aws-sdk/client-s3
+```
+or install the full SDK v2:
+```
+npm install aws-sdk
+```
+### 2. Python
+```
+pip install boto3
+```
+### 3. Java
+```
+<dependency>
+  <groupId>software.amazon.awssdk</groupId>
+  <artifactId>s3</artifactId>
+  <version>2.25.13</version>
+</dependency>
+```
+Or with **Gradle**:
+```
+implementation 'software.amazon.awssdk:s3:2.25.13'
+``` 
+### 4. PHP
+```
+composer require aws/aws-sdk-php
+```
+### 5. Go
+```
+go get github.com/aws/aws-sdk-go-v2
+```
+### 6. Ruby
+```
+gem install aws-sdk
+```
+### 7. .NET (C#)
+```
+dotnet add package AWSSDK.S3
+```
+### 8. C++
+
+Use [AWS SDK for C++ installer guide](https://github.com/aws/aws-sdk-cpp) and CMake to integrate.
+
+**When is AWS SDK required?**
+
+AWS SDK is required when you interact with AWS services inside Lambda, such as:
+
+- **S3:** Upload/download files
+- **DynamoDB:** Store/retrieve data
+- **SQS:** Send/receive messages
+- **SNS:** Send notifications
+- **SES:** Send Emails
+> ***Note: But if your Lambda function only processes data internally (like arithmetic operations), you don’t need AWS SDK.***
